@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Pink Dessert - Premium</title>
+    <link rel="stylesheet" href="as6.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="mySidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="sidebar-menu">
+            <a href="#" onclick="openModal()"><i class="fa fa-star"></i> ติชม / ให้คะแนน</a>
+            <a href="#" onclick="openContact()"><i class="fa fa-envelope"></i> ติดต่อเรา</a>
+        </div>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <span class="openbtn" onclick="openNav()">&#9776;</span>
+            
+            <div class="search-box">
+                <input type="text" id="searchInput" onkeyup="filterMenu()" placeholder="ค้นหาชื่อขนม...">
+                <button><i class="fa fa-search"></i></button>
+            </div>
+
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <div class="slider">
+                        <i class="fa fa-moon"></i>
+                        <i class="fa fa-sun"></i>
+                    </div>
+                </label>
+            </div>
+        </div>
+        <div class="sold-out-banner">
+            <strong>Sold Out Today:</strong> เค้กส้ม, พุดดิ้งมะพร้าว
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Cake"></div>
+                <h3>เค้กช็อกโกแลต</h3>
+                <p>฿85</p>
+            </div>
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400" alt="Donut"></div>
+                <h3>โดนัทสตอเบอร์รี่</h3>
+                <p>฿45</p>
+            </div>
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?w=400" alt="Macaron"></div>
+                <h3>มาการองหวานใจ</h3>
+                <p>฿120</p>
+            </div>
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400" alt="Cheesecake"></div>
+                <h3>ชีสเค้กหน้าไหม้</h3>
+                <p>฿95</p>
+            </div>
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1532105956626-ce5c407b4966?w=400" alt="Cupcake"></div>
+                <h3>คัพเค้กเรดเวลเวท</h3>
+                <p>฿55</p>
+            </div>
+            <div class="menu-card">
+                <div class="img-container"><img src="https://images.unsplash.com/photo-1509446733542-a740fd06934c?w=400" alt="Cookie"></div>
+                <h3>คุกกี้เนยสด</h3>
+                <p>฿35</p>
+            </div>
+        </div>
+
+        <div class="pagination">
+            <div class="pages">
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+            </div>
+            <a href="#" class="next">ถัดไป &raquo;</a>
+        </div>
+    </main>
+
+    <div id="feedbackModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>ติชมร้านเรา</h2>
+            <div class="star-rating">
+                <input type="radio" name="star" id="st5"><label for="st5">★</label>
+                <input type="radio" name="star" id="st4"><label for="st4">★</label>
+                <input type="radio" name="star" id="st3"><label for="st3">★</label>
+                <input type="radio" name="star" id="st2"><label for="st2">★</label>
+                <input type="radio" name="star" id="st1"><label for="st1">★</label>
+            </div>
+            <textarea placeholder="บอกความรู้สึกของคุณ..."></textarea>
+            <button class="btn-primary" onclick="closeModal()">ส่งความเห็น</button>
+        </div>
+    </div>
+
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContact()">&times;</span>
+            <h2><i class="fa fa-paper-plane"></i> ติดต่อเรา</h2>
+            <input type="text" placeholder="ชื่อของคุณ" style="width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ddd;">
+            <input type="email" placeholder="อีเมลของคุณ" style="width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ddd;">
+            <textarea placeholder="ข้อความถึงเรา..."></textarea>
+            <button class="btn-primary" onclick="closeContact()">ส่งข้อความ</button>
+        </div>
+    </div>
+
+    <button id="backToTop" onclick="scrollToTop()"><i class="fa fa-arrow-up"></i></button>
+
+    <script src="as6.js"></script>
+</body>
+</html>
